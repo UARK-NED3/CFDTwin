@@ -110,6 +110,18 @@ https://uark-ned3.github.io/CFDTwin/examples/.
 - [Tutorials](https://uark-ned3.github.io/CFDTwin/tutorials/full_workflow/)
 - [Quickstart](https://uark-ned3.github.io/CFDTwin/quickstart/)
 
+## Acknowledgements
+
+This material is based upon work supported by the National Science Foundation
+(NSF) under Grant No.
+[OIA-2429580](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2429580)
+and Grant No.
+[TI-2431969](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2431969).
+
+Any opinions, findings, and conclusions or recommendations expressed in this
+material are those of the authors and do not necessarily reflect the views of
+the National Science Foundation.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
