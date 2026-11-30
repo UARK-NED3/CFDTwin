@@ -53,3 +53,15 @@ print(pred.values.shape)
 - [Full workflow tutorial](tutorials/full_workflow.md) — the example above with explanations
 - [Training tuning](tutorials/training_tuning.md) — POD modes, NN config, per-output overrides
 - [API reference](api/project.md) — every method, every argument
+
+## Acknowledgements
+
+This material is based upon work supported by the National Science Foundation
+(NSF) under Grant No.
+[OIA-2429580](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2429580)
+and Grant No.
+[TI-2431969](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2431969).
+
+Any opinions, findings, and conclusions or recommendations expressed in this
+material are those of the authors and do not necessarily reflect the views of
+the National Science Foundation.
